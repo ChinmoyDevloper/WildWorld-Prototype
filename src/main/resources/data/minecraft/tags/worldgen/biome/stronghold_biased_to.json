@@ -1,0 +1,14 @@
+{
+    "values":  [
+                   "wildworld:autumn_forest",
+                   "wildworld:blossom_meadow",
+                   "wildworld:charred_woodlands",
+                   "wildworld:dry_steppe",
+                   "wildworld:forest_archipelago",
+                   "wildworld:golden_conifer_highlands",
+                   "wildworld:redwood_forest",
+                   "wildworld:temperate_plains_hills",
+                   "wildworld:himalayan_valley"
+               ],
+    "replace":  false
+}

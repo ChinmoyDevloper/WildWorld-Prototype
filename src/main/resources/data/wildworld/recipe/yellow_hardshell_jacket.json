@@ -1,0 +1,31 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "Y": "minecraft:yellow_wool",
+    "K": "minecraft:black_wool",
+    "C": "minecraft:leather_chestplate"
+  },
+  "pattern": [
+    "YKY",
+    "YCY",
+    "YYY"
+  ],
+  "result": {
+    "id": "minecraft:iron_chestplate",
+    "components": {
+      "minecraft:item_model": "wildworld:yellow_hardshell_jacket",
+      "minecraft:equippable": {
+        "slot": "chest",
+        "asset_id": "wildworld:yellow_hardshell_suit"
+      },
+      "minecraft:custom_name": "Summit Yellow Hardshell",
+      "minecraft:lore": [
+        "Protects against lethal Everest cold (1/4)"
+      ],
+      "minecraft:custom_data": {
+        "wildworld_thermal": true
+      }
+    }
+  }
+}

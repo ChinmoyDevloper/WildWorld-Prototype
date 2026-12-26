@@ -1,0 +1,134 @@
+{
+    "attributes":  {
+                       "minecraft:audio/ambient_sounds":  {
+                                                              "additions":  {
+                                                                                "sound":  "minecraft:ambient.basalt_deltas.additions",
+                                                                                "tick_chance":  0.0111
+                                                                            },
+                                                              "loop":  "minecraft:ambient.basalt_deltas.loop",
+                                                              "mood":  {
+                                                                           "block_search_extent":  8,
+                                                                           "offset":  2.0,
+                                                                           "sound":  "minecraft:ambient.basalt_deltas.mood",
+                                                                           "tick_delay":  6000
+                                                                       }
+                                                          },
+                       "minecraft:audio/background_music":  {
+                                                                "default":  {
+                                                                                "max_delay":  24000,
+                                                                                "min_delay":  12000,
+                                                                                "sound":  "minecraft:music.nether.basalt_deltas"
+                                                                            }
+                                                            },
+                       "minecraft:gameplay/natural_mob_spawns":  {
+                                                                     "argument":  {
+                                                                                      "spawn_costs":  {
+
+                                                                                                      },
+                                                                                      "spawns_by_category":  {
+                                                                                                                 "creature":  [
+                                                                                                                                  {
+                                                                                                                                      "type":  "minecraft:strider",
+                                                                                                                                      "count":  {
+                                                                                                                                                    "type":  "minecraft:uniform",
+                                                                                                                                                    "max_inclusive":  2,
+                                                                                                                                                    "min_inclusive":  1
+                                                                                                                                                },
+                                                                                                                                      "weight":  60
+                                                                                                                                  }
+                                                                                                                              ],
+                                                                                                                 "monster":  [
+                                                                                                                                 {
+                                                                                                                                     "type":  "minecraft:ghast",
+                                                                                                                                     "count":  1,
+                                                                                                                                     "weight":  40
+                                                                                                                                 },
+                                                                                                                                 {
+                                                                                                                                     "type":  "minecraft:magma_cube",
+                                                                                                                                     "count":  {
+                                                                                                                                                   "type":  "minecraft:uniform",
+                                                                                                                                                   "max_inclusive":  5,
+                                                                                                                                                   "min_inclusive":  2
+                                                                                                                                               },
+                                                                                                                                     "weight":  100
+                                                                                                                                 }
+                                                                                                                             ]
+                                                                                                             }
+                                                                                  },
+                                                                     "modifier":  "overlay"
+                                                                 },
+                       "minecraft:visual/ambient_particles":  {
+                                                                  "argument":  [
+                                                                                   {
+                                                                                       "particle":  {
+                                                                                                        "type":  "minecraft:white_ash"
+                                                                                                    },
+                                                                                       "probability":  0.118093334
+                                                                                   }
+                                                                               ],
+                                                                  "modifier":  "append"
+                                                              },
+                       "minecraft:visual/sky_color":  "#6c6970",
+                       "minecraft:visual/fog_color":  "#857f82"
+                   },
+    "carvers":  [
+                    "minecraft:cave",
+                    "minecraft:cave_extra_underground",
+                    "minecraft:canyon"
+                ],
+    "downfall":  0,
+    "effects":  {
+                    "water_color":  "#2f4a5c",
+                    "grass_color":  "#6e6552",
+                    "foliage_color":  "#615845"
+                },
+    "features":  [
+                     [
+
+                     ],
+                     [
+                         "wildworld:channel", "minecraft:lake_lava_underground",
+                         "minecraft:lake_lava_surface"
+                     ],
+                     [
+                         "minecraft:amethyst_geode",
+                         "wildworld:rock_cluster_arctic"
+                     ],
+                     [
+                         "minecraft:monster_room",
+                         "minecraft:monster_room_deep"
+                     ],
+                     [
+
+                     ],
+                     [
+
+                     ],
+                     [
+                         "minecraft:ore_dirt",
+                         "minecraft:ore_gravel",
+                         "minecraft:ore_coal_upper",
+                         "minecraft:ore_coal_lower",
+                         "minecraft:ore_iron_upper",
+                         "minecraft:ore_iron_middle",
+                         "minecraft:ore_gold",
+                         "minecraft:ore_redstone",
+                         "minecraft:ore_diamond",
+                         "minecraft:ore_copper"
+                     ],
+                     [
+
+                     ],
+                     [
+                         "minecraft:spring_lava"
+                     ],
+                     [
+                         "minecraft:patch_dead_bush"
+                     ],
+                     [
+                         "minecraft:freeze_top_layer"
+                     ]
+                 ],
+    "has_precipitation":  false,
+    "temperature":  1.4
+}

@@ -1,0 +1,32 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "K": "minecraft:black_wool",
+    "R": "minecraft:red_wool",
+    "F": "minecraft:leather_boots",
+    "I": "minecraft:iron_ingot"
+  },
+  "pattern": [
+    "K K",
+    "RFR",
+    "I I"
+  ],
+  "result": {
+    "id": "minecraft:iron_boots",
+    "components": {
+      "minecraft:item_model": "wildworld:rescue_down_boots",
+      "minecraft:equippable": {
+        "slot": "feet",
+        "asset_id": "wildworld:rescue_down_suit"
+      },
+      "minecraft:custom_name": "Rescue Down Boots",
+      "minecraft:lore": [
+        "Protects against lethal Everest cold (1/4)"
+      ],
+      "minecraft:custom_data": {
+        "wildworld_thermal": true
+      }
+    }
+  }
+}

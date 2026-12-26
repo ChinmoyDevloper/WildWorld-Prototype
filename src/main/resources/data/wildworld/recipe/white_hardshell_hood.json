@@ -1,0 +1,30 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "W": "minecraft:white_wool",
+    "B": "minecraft:blue_stained_glass_pane",
+    "H": "minecraft:leather_helmet"
+  },
+  "pattern": [
+    "WWW",
+    "WHW",
+    "B B"
+  ],
+  "result": {
+    "id": "minecraft:iron_helmet",
+    "components": {
+      "minecraft:item_model": "wildworld:white_hardshell_hood",
+      "minecraft:equippable": {
+        "slot": "head"
+      },
+      "minecraft:custom_name": "Glacier White Hood",
+      "minecraft:lore": [
+        "Protects against lethal Everest cold (1/4)"
+      ],
+      "minecraft:custom_data": {
+        "wildworld_thermal": true
+      }
+    }
+  }
+}

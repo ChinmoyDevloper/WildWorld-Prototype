@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "id": "wildworld",
+  "version": "${version}",
+  "name": "WildWorld",
+  "description": "WildWorld's custom creatures, worlds, items, and systems. GRIMCOIL is the first creature in development.",
+  "authors": ["WildWorld Team"],
+  "contact": {},
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "client": ["com.wildworld.client.BlizzardClient"],
+    "main": [
+      "com.wildworld.WildWorldMod"
+    ]
+  },
+  "mixins": [{"config":"wildworld.client.mixins.json","environment":"client"}],
+  "depends": {
+    "fabricloader": ">=0.20.1",
+    "minecraft": "=26.4.1",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}
+

@@ -1,0 +1,32 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "K": "minecraft:black_wool",
+    "R": "minecraft:red_wool",
+    "F": "minecraft:feather",
+    "C": "minecraft:leather_chestplate"
+  },
+  "pattern": [
+    "KKK",
+    "RCR",
+    "RFR"
+  ],
+  "result": {
+    "id": "minecraft:iron_chestplate",
+    "components": {
+      "minecraft:item_model": "wildworld:rescue_down_jacket",
+      "minecraft:equippable": {
+        "slot": "chest",
+        "asset_id": "wildworld:rescue_down_suit"
+      },
+      "minecraft:custom_name": "Rescue Down Jacket",
+      "minecraft:lore": [
+        "Protects against lethal Everest cold (1/4)"
+      ],
+      "minecraft:custom_data": {
+        "wildworld_thermal": true
+      }
+    }
+  }
+}

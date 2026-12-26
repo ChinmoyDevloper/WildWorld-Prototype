@@ -1,0 +1,7 @@
+{
+  "parent": "wildworld:item/oxygen_mask_3d_base",
+  "textures": {
+    "0": "wildworld:item/yellow_hardshell_mask_3d",
+    "particle": "wildworld:item/yellow_hardshell_mask_3d"
+  }
+}

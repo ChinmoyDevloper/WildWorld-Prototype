@@ -1,0 +1,9 @@
+{
+    "values":  [
+                   "wildworld:alpine_glacier_mountains",
+                   "wildworld:golden_conifer_highlands",
+                   "wildworld:volcanic_barrens",
+                   "wildworld:himalayan_valley"
+               ],
+    "replace":  false
+}

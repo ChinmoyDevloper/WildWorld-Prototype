@@ -1,0 +1,7 @@
+{
+  "water": false,
+  "type": "wildworld:settlement",
+  "spawn_overrides": {},
+  "step": "surface_structures",
+  "biomes": "#wildworld:settlements"
+}

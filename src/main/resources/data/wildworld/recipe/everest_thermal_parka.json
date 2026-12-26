@@ -1,0 +1,31 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "W": "minecraft:white_wool",
+    "R": "minecraft:red_wool",
+    "C": "minecraft:leather_chestplate"
+  },
+  "pattern": [
+    "W W",
+    "RCR",
+    "RWR"
+  ],
+  "result": {
+    "id": "minecraft:iron_chestplate",
+    "components": {
+      "minecraft:item_model": "wildworld:everest_thermal_parka",
+      "minecraft:equippable": {
+        "slot": "chest",
+        "asset_id": "wildworld:everest_suit"
+      },
+      "minecraft:custom_name": "Everest Thermal Parka",
+      "minecraft:lore": [
+        "Protects against lethal Everest cold (1/4)"
+      ],
+      "minecraft:custom_data": {
+        "wildworld_thermal": true
+      }
+    }
+  }
+}

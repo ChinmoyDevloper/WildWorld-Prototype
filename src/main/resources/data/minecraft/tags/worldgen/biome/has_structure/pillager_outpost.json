@@ -1,0 +1,9 @@
+{
+  "values": [
+    "wildworld:blossom_meadow",
+    "wildworld:dry_steppe",
+    "wildworld:golden_conifer_highlands",
+    "wildworld:temperate_plains_hills"
+  ],
+  "replace": false
+}

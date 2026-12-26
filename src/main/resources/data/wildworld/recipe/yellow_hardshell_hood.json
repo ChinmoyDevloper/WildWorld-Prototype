@@ -1,0 +1,30 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "Y": "minecraft:yellow_wool",
+    "G": "minecraft:cyan_stained_glass_pane",
+    "H": "minecraft:leather_helmet"
+  },
+  "pattern": [
+    "YYY",
+    "YHY",
+    "G G"
+  ],
+  "result": {
+    "id": "minecraft:iron_helmet",
+    "components": {
+      "minecraft:item_model": "wildworld:yellow_hardshell_hood",
+      "minecraft:equippable": {
+        "slot": "head"
+      },
+      "minecraft:custom_name": "Summit Yellow Hood",
+      "minecraft:lore": [
+        "Protects against lethal Everest cold (1/4)"
+      ],
+      "minecraft:custom_data": {
+        "wildworld_thermal": true
+      }
+    }
+  }
+}

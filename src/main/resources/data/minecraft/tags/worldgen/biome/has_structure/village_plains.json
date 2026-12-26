@@ -1,0 +1,11 @@
+{
+  "replace": false,
+  "values": [
+    "wildworld:temperate_plains_hills",
+    "wildworld:lush_river_valley",
+    "wildworld:blossom_meadow",
+    "wildworld:golden_conifer_highlands",
+    "wildworld:autumn_forest",
+    "wildworld:forest_archipelago"
+  ]
+}

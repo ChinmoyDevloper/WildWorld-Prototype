@@ -1,0 +1,30 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "K": "minecraft:black_wool",
+    "G": "minecraft:orange_stained_glass_pane",
+    "H": "minecraft:leather_helmet"
+  },
+  "pattern": [
+    "KKK",
+    "KHK",
+    "GGG"
+  ],
+  "result": {
+    "id": "minecraft:iron_helmet",
+    "components": {
+      "minecraft:item_model": "wildworld:alpine_stealth_hood",
+      "minecraft:equippable": {
+        "slot": "head"
+      },
+      "minecraft:custom_name": "Alpine Stealth Hood",
+      "minecraft:lore": [
+        "Protects against lethal Everest cold (1/4)"
+      ],
+      "minecraft:custom_data": {
+        "wildworld_thermal": true
+      }
+    }
+  }
+}

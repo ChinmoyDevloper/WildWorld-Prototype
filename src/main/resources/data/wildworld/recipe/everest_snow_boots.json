@@ -1,0 +1,32 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "W": "minecraft:white_wool",
+    "B": "minecraft:brown_wool",
+    "K": "minecraft:leather_boots",
+    "L": "minecraft:leather"
+  },
+  "pattern": [
+    "W W",
+    "BKB",
+    "L L"
+  ],
+  "result": {
+    "id": "minecraft:iron_boots",
+    "components": {
+      "minecraft:item_model": "wildworld:everest_snow_boots",
+      "minecraft:equippable": {
+        "slot": "feet",
+        "asset_id": "wildworld:everest_suit"
+      },
+      "minecraft:custom_name": "Everest Snow Boots",
+      "minecraft:lore": [
+        "Protects against lethal Everest cold (1/4)"
+      ],
+      "minecraft:custom_data": {
+        "wildworld_thermal": true
+      }
+    }
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "placement": {
+    "type": "minecraft:random_spread",
+    "salt": 84729103,
+    "spacing": 80,
+    "separation": 64,
+    "frequency": 0.45
+  },
+  "structures": [
+    {
+      "structure": "wildworld:everest_village",
+      "weight": 1
+    }
+  ]
+}

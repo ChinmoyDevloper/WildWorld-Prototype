@@ -1,0 +1,14 @@
+{
+  "values": [
+    "wildworld:arctic_fjords",
+    "wildworld:autumn_forest",
+    "wildworld:blossom_meadow",
+    "wildworld:chalk_cliffs",
+    "wildworld:charred_woodlands",
+    "wildworld:forest_archipelago",
+    "wildworld:lush_river_valley",
+    "wildworld:redwood_forest",
+    "wildworld:temperate_plains_hills"
+  ],
+  "replace": false
+}

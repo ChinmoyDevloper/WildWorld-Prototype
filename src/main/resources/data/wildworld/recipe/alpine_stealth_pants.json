@@ -1,0 +1,31 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "K": "minecraft:black_wool",
+    "F": "minecraft:feather",
+    "L": "minecraft:leather_leggings"
+  },
+  "pattern": [
+    "KKK",
+    "KLK",
+    "F F"
+  ],
+  "result": {
+    "id": "minecraft:iron_leggings",
+    "components": {
+      "minecraft:item_model": "wildworld:alpine_stealth_pants",
+      "minecraft:equippable": {
+        "slot": "legs",
+        "asset_id": "wildworld:stealth_suit"
+      },
+      "minecraft:custom_name": "Alpine Stealth Pants",
+      "minecraft:lore": [
+        "Protects against lethal Everest cold (1/4)"
+      ],
+      "minecraft:custom_data": {
+        "wildworld_thermal": true
+      }
+    }
+  }
+}

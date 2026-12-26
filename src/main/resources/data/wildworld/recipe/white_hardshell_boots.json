@@ -1,0 +1,31 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "W": "minecraft:white_wool",
+    "K": "minecraft:black_wool",
+    "F": "minecraft:leather_boots"
+  },
+  "pattern": [
+    "W W",
+    "WFW",
+    "K K"
+  ],
+  "result": {
+    "id": "minecraft:iron_boots",
+    "components": {
+      "minecraft:item_model": "wildworld:white_hardshell_boots",
+      "minecraft:equippable": {
+        "slot": "feet",
+        "asset_id": "wildworld:white_hardshell_suit"
+      },
+      "minecraft:custom_name": "Glacier White Boots",
+      "minecraft:lore": [
+        "Protects against lethal Everest cold (1/4)"
+      ],
+      "minecraft:custom_data": {
+        "wildworld_thermal": true
+      }
+    }
+  }
+}

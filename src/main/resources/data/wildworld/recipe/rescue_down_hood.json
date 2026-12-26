@@ -1,0 +1,31 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "K": "minecraft:black_wool",
+    "R": "minecraft:red_wool",
+    "G": "minecraft:red_stained_glass_pane",
+    "H": "minecraft:leather_helmet"
+  },
+  "pattern": [
+    "KKK",
+    "RHR",
+    "G G"
+  ],
+  "result": {
+    "id": "minecraft:iron_helmet",
+    "components": {
+      "minecraft:item_model": "wildworld:rescue_down_hood",
+      "minecraft:equippable": {
+        "slot": "head"
+      },
+      "minecraft:custom_name": "Rescue Down Hood",
+      "minecraft:lore": [
+        "Protects against lethal Everest cold (1/4)"
+      ],
+      "minecraft:custom_data": {
+        "wildworld_thermal": true
+      }
+    }
+  }
+}

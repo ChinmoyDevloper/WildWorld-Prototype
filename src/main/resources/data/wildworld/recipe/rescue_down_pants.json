@@ -1,0 +1,31 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "K": "minecraft:black_wool",
+    "R": "minecraft:red_wool",
+    "L": "minecraft:leather_leggings"
+  },
+  "pattern": [
+    "KRK",
+    "KLK",
+    "R R"
+  ],
+  "result": {
+    "id": "minecraft:iron_leggings",
+    "components": {
+      "minecraft:item_model": "wildworld:rescue_down_pants",
+      "minecraft:equippable": {
+        "slot": "legs",
+        "asset_id": "wildworld:rescue_down_suit"
+      },
+      "minecraft:custom_name": "Rescue Down Pants",
+      "minecraft:lore": [
+        "Protects against lethal Everest cold (1/4)"
+      ],
+      "minecraft:custom_data": {
+        "wildworld_thermal": true
+      }
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "layers": {
+    "humanoid": [
+      {
+        "texture": "wildworld:white_hardshell_suit"
+      }
+    ],
+    "humanoid_leggings": [
+      {
+        "texture": "wildworld:white_hardshell_suit"
+      }
+    ]
+  }
+}

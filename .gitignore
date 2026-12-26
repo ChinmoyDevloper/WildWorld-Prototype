@@ -1,0 +1,28 @@
+# Gradle and build output
+.gradle/
+build/
+out/
+
+# IDE metadata
+.idea/
+*.iml
+.vscode/
+
+# Minecraft run data, game saves and local QA
+run/
+qa/
+logs/
+saves/
+
+# Private configuration and backups
+.env
+.env.*
+local.properties
+*.zip
+*.encrypted-backup
+backup*/
+WildWorld_Backup*/
+WildWorld_Handoff*/
+WildWorld_Session_Log*
+.DS_Store
+Thumbs.db

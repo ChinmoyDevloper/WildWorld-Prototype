@@ -1,0 +1,31 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "W": "minecraft:white_wool",
+    "K": "minecraft:black_wool",
+    "C": "minecraft:leather_chestplate"
+  },
+  "pattern": [
+    "WKW",
+    "WCW",
+    "WWW"
+  ],
+  "result": {
+    "id": "minecraft:iron_chestplate",
+    "components": {
+      "minecraft:item_model": "wildworld:white_hardshell_jacket",
+      "minecraft:equippable": {
+        "slot": "chest",
+        "asset_id": "wildworld:white_hardshell_suit"
+      },
+      "minecraft:custom_name": "Glacier White Hardshell",
+      "minecraft:lore": [
+        "Protects against lethal Everest cold (1/4)"
+      ],
+      "minecraft:custom_data": {
+        "wildworld_thermal": true
+      }
+    }
+  }
+}

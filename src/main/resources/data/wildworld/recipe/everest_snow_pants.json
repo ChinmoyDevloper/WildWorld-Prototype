@@ -1,0 +1,31 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "G": "minecraft:gray_wool",
+    "W": "minecraft:white_wool",
+    "L": "minecraft:leather_leggings"
+  },
+  "pattern": [
+    "GGG",
+    "GLG",
+    "W W"
+  ],
+  "result": {
+    "id": "minecraft:iron_leggings",
+    "components": {
+      "minecraft:item_model": "wildworld:everest_snow_pants",
+      "minecraft:equippable": {
+        "slot": "legs",
+        "asset_id": "wildworld:everest_suit"
+      },
+      "minecraft:custom_name": "Everest Snow Pants",
+      "minecraft:lore": [
+        "Protects against lethal Everest cold (1/4)"
+      ],
+      "minecraft:custom_data": {
+        "wildworld_thermal": true
+      }
+    }
+  }
+}

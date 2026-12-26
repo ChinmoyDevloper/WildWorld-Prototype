@@ -1,0 +1,31 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "K": "minecraft:black_wool",
+    "F": "minecraft:feather",
+    "C": "minecraft:leather_chestplate"
+  },
+  "pattern": [
+    "KFK",
+    "KCK",
+    "KKK"
+  ],
+  "result": {
+    "id": "minecraft:iron_chestplate",
+    "components": {
+      "minecraft:item_model": "wildworld:alpine_stealth_puffer",
+      "minecraft:equippable": {
+        "slot": "chest",
+        "asset_id": "wildworld:stealth_suit"
+      },
+      "minecraft:custom_name": "Alpine Stealth Puffer",
+      "minecraft:lore": [
+        "Protects against lethal Everest cold (1/4)"
+      ],
+      "minecraft:custom_data": {
+        "wildworld_thermal": true
+      }
+    }
+  }
+}
